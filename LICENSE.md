@@ -1,2 +1,1 @@
-
-Copyright (C) 2026 Mike Mayori
+Copyright (C) 2026 
